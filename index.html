@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Simple EduPlatform</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">EduSimple</div>
+        <div class="user-profile">User Account</div>
+    </header>
+
+    <div class="container">
+        <div id="dashboard">
+            <h2>Your Classes</h2>
+            <div class="class-grid" id="classGrid">
+                <div class="card" onclick="openClass('Science 101', '#1a73e8')">
+                    <div class="card-banner" style="background: #1a73e8;">
+                        <h3>Science 101</h3>
+                    </div>
+                    <div class="card-info">Teacher: Mr. Smith</div>
+                </div>
+
+                <div class="card" onclick="openClass('Math Basics', '#137333')">
+                    <div class="card-banner" style="background: #137333;">
+                        <h3>Math Basics</h3>
+                    </div>
+                    <div class="card-info">Teacher: Ms. Doe</div>
+                </div>
+            </div>
+        </div>
+
+        <div id="classView" class="hidden">
+            <button class="back-btn" onclick="goBack()">← Back to Dashboard</button>
+            
+            <div id="classHeader" class="banner">
+                <h1 id="classTitle">Class Name</h1>
+                <p>Course Stream</p>
+            </div>
+            
+            <div class="feed">
+                <div class="post">
+                    <strong>Announcement</strong>
+                    <p>Welcome to the class! Check the materials tab for updates.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="App.js"></script>
+</body>
+</html>
